@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voteer — Enzo Wattebled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/project.css">
+</head>
+<!-- Pour une autre page projet : change uniquement data-project (carbo, stonks, voteer, amply, utopiales, other, wave, chaos, raum, offwhite, runover) puis remplace les visuels et les textes. -->
+<body data-project="voteer" data-category="Freelance" data-kicker="UX-UI Design">
+<div id="dot"></div>
+<div id="peek"></div>
+<div id="lb" aria-hidden="true"></div>
+
+<nav>
+  <a href="index.html#top">Enzo Wattebled</a>
+  <div class="links">
+    <a href="about.html">About me</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="orb" id="orb"><div id="orbimg"></div></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+  <div class="toprow">
+    <!-- Top CTA: back to all projects -->
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+  </div>
+
+  <div class="hero-main">
+    <p class="kicker" id="kicker">UX-UI Design</p>
+    <h1 id="title">Voteer</h1>
+    <dl class="meta">
+      <div><dt>Year</dt><dd id="mYear">2025</dd></div>
+      <div><dt>Category</dt><dd id="mCat">UX-UI Design</dd></div>
+      <div><dt>Role</dt><dd>Product Designer</dd></div>
+      <div><dt>Duration</dt><dd>1 month</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="gallery">
+
+  <!-- Full-width visual. Replace .ph with <img src="..." alt="..."> or <video src="..." autoplay muted loop playsinline> -->
+  <figure class="media browser full reveal" data-speed="1" style="--ar:2160/1200;--g1:#2001FF;--g2:#a99bff">
+    <div class="frame">
+      <div class="chrome"><i></i><i></i><i></i></div>
+      <div class="window"><div class="inner"><img src="assets/img/voteer/01-live-vote-monitoring.jpg" alt="Voteer admin interface to manage votes and monitor answers live" loading="lazy"></div></div>
+    </div>
+    <figcaption><span>01</span>Live vote monitoring</figcaption>
+  </figure>
+
+  <section class="text reveal">
+    <h2>Context<small>Brief</small></h2>
+    <p class="lead">Voteer is a voting application that eases internal decisions for large companies. I designed the interfaces to create a list of questions of different types (radio, multiselect, etc.) and to monitor in real time the answers of a large number of participants.</p>
+  </section>
+
+  <div class="row asym">
+    <figure class="media browser reveal" data-speed="1" style="--ar:2160/1350;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/02-wireframe-voter-information.jpg" alt="Voteer wireframe of the voter information screen" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>02</span>Wireframe - Voter information</figcaption>
+    </figure>
+    <figure class="media browser push reveal" data-speed="1" style="--ar:2160/1350;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/03-wireframe-voting-screen.jpg" alt="Voteer wireframe of the voting screen" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>03</span>Wireframe - Voting screen</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Approach<small>Process</small></h2>
+    <p class="lead">I audited existing voting and poll applications, listing what works well and what could be improved in their user flows, then built our own experience on those findings. I wireframed every feature before applying the graphic charter.</p>
+  </section>
+
+  <div class="row asym">
+    <figure class="media bare reveal" data-speed="1" style="--ar:2173/1152">
+      <div class="window"><div class="inner"><img src="assets/img/voteer/04-mobile-voting-flow.png" alt="Voteer mobile screens: OTP verification, information, vote and results" loading="lazy"></div></div>
+      <figcaption><span>04</span>Mobile - Voting flow</figcaption>
+    </figure>
+    <figure class="media bare push reveal" data-speed="1" style="--ar:1406/1506">
+      <div class="window"><div class="inner"><img src="assets/img/voteer/05-mobile-vote-types.png" alt="Voteer mobile vote screen and split vote keypad" loading="lazy"></div></div>
+      <figcaption><span>05</span>Mobile - Vote types</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Desktop interface<small>Web screens</small></h2>
+    <p class="lead">Present the desktop screens here: one large screen for the overview, then overlapping screens to show the flow.</p>
+  </section>
+
+  <div class="row chain">
+    <figure class="media browser reveal" data-speed="1" style="--ar:16/9;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/06-account-creation.jpg" alt="Voteer account creation screen" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>06</span>Account creation</figcaption>
+    </figure>
+    <figure class="media browser reveal" data-speed="1" style="--ar:16/9;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/07-admin-vote-dashboard.jpg" alt="Voteer admin vote dashboard in dark mode" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>07</span>Admin - Vote dashboard</figcaption>
+    </figure>
+    <figure class="media browser reveal" data-speed="1" style="--ar:16/9;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/08-voter-information.jpg" alt="Voteer voter information screen in dark mode" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>08</span>Voter - Information</figcaption>
+    </figure>
+    <figure class="media browser reveal" data-speed="1" style="--ar:16/9;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/09-admin-questions.jpg" alt="Voteer admin screen listing participant questions" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>09</span>Admin - Questions</figcaption>
+    </figure>
+    <figure class="media browser reveal" data-speed="1" style="--ar:16/9;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/voteer/10-admin-vote-creation.jpg" alt="Voteer admin vote creation screen with question types" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>10</span>Admin - Vote creation</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Outcome<small>Impact</small></h2>
+    <p class="lead">The application covers the essentials of voting and adds vote delegation and manual counting for extra security. A follow-up system by email or SMS helps keep participation high on every vote. You can visit the application on <a href="https://www.voteer.com/fr" target="_blank" rel="noopener">their website</a>.</p>
+  </section>
+</main>
+
+<!-- End-of-page CTAs: same buttons as the top -->
+<section class="end">
+  <div class="ctas">
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+    <a class="cta fwd" id="nextEndA" href="#" data-peek>
+      <em data-cl>Next</em><span data-cl id="nextEndName">Project</span><b data-cl>→</b>
+    </a>
+  </div>
+</section>
+
+<script src="assets/js/orb-gl.js"></script>
+<script src="assets/js/project.js"></script>
+<script src="assets/js/keys.js"></script>
+</body>
+</html>

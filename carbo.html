@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carbo — Enzo Wattebled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/project.css">
+</head>
+<!-- Pour une autre page projet : change uniquement data-project (carbo, stonks, voteer, amply, utopiales, other, wave, chaos, raum, offwhite, runover) puis remplace les visuels et les textes. -->
+<body data-project="carbo" data-category="Permanent contract" data-kicker="UX-UI Design">
+<div id="dot"></div>
+<div id="peek"></div>
+<div id="lb" aria-hidden="true"></div>
+
+<nav>
+  <a href="index.html#top">Enzo Wattebled</a>
+  <div class="links">
+    <a href="about.html">About me</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="orb" id="orb"><div id="orbimg"></div></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+  <div class="toprow">
+    <!-- Top CTA: back to all projects -->
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+  </div>
+
+  <div class="hero-main">
+    <p class="kicker" id="kicker">UX-UI Design</p>
+    <h1 id="title">Carbo</h1>
+    <dl class="meta">
+      <div><dt>Year</dt><dd id="mYear">2025</dd></div>
+      <div><dt>Category</dt><dd id="mCat">UX-UI Design</dd></div>
+      <div><dt>Role</dt><dd>Product Designer</dd></div>
+      <div><dt>Duration</dt><dd>4 years</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="gallery">
+
+  <!-- Full-width visual. Replace .ph with <img src="..." alt="..."> or <video src="..." autoplay muted loop playsinline> -->
+  <figure class="media browser full reveal" data-speed="1" style="--ar:9/5;--g1:#2001FF;--g2:#a99bff">
+    <div class="frame">
+      <div class="chrome"><i></i><i></i><i></i></div>
+      <div class="window"><div class="inner"><img src="assets/img/carbo/01-dashboard.jpg" alt="Carbo carbon footprint dashboard" loading="lazy"></div></div>
+    </div>
+    <figcaption><span>01</span>Dashboard</figcaption>
+  </figure>
+
+  <section class="text reveal">
+    <h2>Context<small>Brief</small></h2>
+    <p class="lead">Carbo supports companies in calculating, analyzing and reducing their carbon footprint, through a SaaS application that makes carbon accounting simple.</p>
+  </section>
+
+  <!-- Two offset visuals -->
+  <div class="row asym">
+    <figure class="media ar-45 reveal" data-speed="1.2" style="--g1:#1f3bff;--g2:#8fa0ff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/02-sign-up.jpg" alt="Carbo free trial sign-up screen" loading="lazy"></div></div>
+      <figcaption><span>02</span>Sign-up</figcaption>
+    </figure>
+    <figure class="media ar-1 reveal push" data-speed="0.8" style="--g1:#2001FF;--g2:#c9c1ff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/03-collection-progress.jpg" alt="Carbo carbon measurement flow" loading="lazy"></div></div>
+      <figcaption><span>03</span>Collection progress</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Approach<small>Process</small></h2>
+    <p class="lead">I followed a design thinking approach: user research, user testing and A/B testing, Figma prototyping and collaborative workshops, then split the product into features to develop it iteratively.</p>
+  </section>
+
+  <div class="row opp">
+    <figure class="media browser reveal" data-speed="1" style="--ar:2159/1196;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/04-form-navigation.jpg" alt="Carbo purchases and services measurement screen" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>04</span>Form navigation</figcaption>
+    </figure>
+    <figure class="media browser push reveal" data-speed="1" style="--ar:2160/1200;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/05-form-question.jpg" alt="Carbo form question with a price field" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>05</span>Form question</figcaption>
+    </figure>
+  </div>
+
+  <!-- Three vertical visuals, different speeds -->
+
+  <section class="text reveal">
+    <h2>Achievements<small>Design System</small></h2>
+    <p class="lead">I created, documented and progressively updated a Design System in React, implementing flexible responsive layouts and using variables in Figma.</p>
+  </section>
+
+    <figure class="media browser full reveal" data-speed="1" style="--ar:2163/1175;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame"><div class="chrome"><i></i><i></i><i></i></div><div class="window"><div class="inner"><img src="assets/img/carbo/06-colors.jpg" alt="Carbo design system: color palette" loading="lazy"></div></div></div>
+      <figcaption><span>06</span>Colors</figcaption>
+    </figure>
+
+  <div class="row chain deep">
+    <figure class="media reveal" data-speed="1" style="--ar:3098/1758;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/07-buttons.jpg" alt="Carbo design system: buttons" loading="lazy"></div></div>
+      <figcaption><span>07</span>Buttons</figcaption>
+    </figure>
+    <figure class="media reveal" data-speed="1" style="--ar:2517/1577;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/08-form-fields.jpg" alt="Carbo design system: form fields" loading="lazy"></div></div>
+      <figcaption><span>08</span>Form fields</figcaption>
+    </figure>
+    <figure class="media reveal" data-speed="1" style="--ar:2076/1482;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/09-navigation-menus.jpg" alt="Carbo design system: navigation and menus" loading="lazy"></div></div>
+      <figcaption><span>09</span>Navigation &amp; menus</figcaption>
+    </figure>
+    <figure class="media sm reveal" data-speed="1" style="--ar:1322/1217;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/10-number-inputs.jpg" alt="Carbo design system: number inputs" loading="lazy"></div></div>
+      <figcaption><span>10</span>Number inputs</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Main features<small>UX/UI redesign</small></h2>
+    <p class="lead">Here are two key features for our users: bulk data import with automatic field matching, and the application’s core feature, the creation of a carbon reduction action plan tailored to each company.</p>
+  </section>
+
+  <div class="row opp">
+    <figure class="media browser reveal" data-speed="1" style="--ar:2139/1200;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/11-data-import.jpg" alt="Carbo data import screen with file upload" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>11</span>Data import</figcaption>
+    </figure>
+    <figure class="media browser push reveal" data-speed="1" style="--ar:2128/1199;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/12-data-import-list.jpg" alt="Carbo data import screen" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>12</span>Data import list</figcaption>
+    </figure>
+  </div>
+
+  <div class="row opp">
+    <figure class="media browser reveal" data-speed="1" style="--ar:2185/1197;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/13-action-plan-building.jpg" alt="Carbo action plan builder with available actions" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>13</span>Action plan building</figcaption>
+    </figure>
+    <figure class="media browser push reveal" data-speed="1" style="--ar:2160/1200;--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><img src="assets/img/carbo/14-action-plan-preview.jpg" alt="Carbo carbon reduction trajectory and action plan" loading="lazy"></div></div>
+      </div>
+      <figcaption><span>14</span>Action plan preview</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Mobile interfaces<small>Responsive</small></h2>
+    <p class="lead">Carbo was mainly used on desktop, but moving to a React-based design system made it easy for us to get a responsive application.</p>
+  </section>
+
+  <div class="row three">
+    <figure class="media reveal" data-speed="0.7" style="--ar:585/1266;--g1:#3a2bff;--g2:#9fa8ff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/15-mobile-form-date-picker.jpg" alt="Carbo mobile: arrival date question" loading="lazy"></div></div>
+      <figcaption><span>15</span>Mobile form - Date picker</figcaption>
+    </figure>
+    <figure class="media reveal lift" data-speed="1.3" style="--ar:585/1266;--g1:#2001FF;--g2:#7f6dff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/16-mobile-form-list.jpg" alt="Carbo mobile: commute transport modes" loading="lazy"></div></div>
+      <figcaption><span>16</span>Mobile form - List</figcaption>
+    </figure>
+    <figure class="media reveal" data-speed="0.9" style="--ar:585/1266;--g1:#5b4bff;--g2:#d6d1ff">
+      <div class="window"><div class="inner"><img src="assets/img/carbo/17-mobile-form-popover.jpg" alt="Carbo mobile: add a transport mode dialog" loading="lazy"></div></div>
+      <figcaption><span>17</span>Mobile form - Popover</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Product visuals<small>Marketing</small></h2>
+    <p class="lead">I created visuals for our marketing team, with the aim of showcasing our features and product advances.</p>
+  </section>
+
+  <div class="row chain deep prod">
+  <figure class="media bare reveal" data-speed="1" style="--ar:2000/1262">
+    <div class="window"><div class="inner"><img src="assets/img/carbo/18-product-visual-import.png" alt="Carbo product visual: file import screen with the imported files list" loading="lazy"></div></div>
+    <figcaption><span>18</span>Product visual - Import</figcaption>
+  </figure>
+
+  <figure class="media bare reveal" data-speed="1" style="--ar:2000/1136">
+    <div class="window"><div class="inner"><img src="assets/img/carbo/19-product-visual-measure.png" alt="Carbo product visual: emission factors table with life cycle emissions" loading="lazy"></div></div>
+    <figcaption><span>19</span>Product visual - Measure</figcaption>
+  </figure>
+
+  <figure class="media bare reveal" data-speed="1" style="--ar:1951/1813">
+    <div class="window"><div class="inner"><img src="assets/img/carbo/20-product-visual-action-plan.png" alt="Carbo product visual: low-carbon action plan with reduction targets" loading="lazy"></div></div>
+    <figcaption><span>20</span>Product visual - Action plan</figcaption>
+  </figure>
+
+  <figure class="media bare reveal" data-speed="1" style="--ar:2000/1583">
+    <div class="window"><div class="inner"><img src="assets/img/carbo/21-product-visual-prompt.png" alt="Carbo product visual: product description prompt and generated inventory" loading="lazy"></div></div>
+    <figcaption><span>21</span>Product visual - Prompt</figcaption>
+  </figure>
+
+  <figure class="media bare reveal" data-speed="1" style="--ar:1987/1824">
+    <div class="window"><div class="inner"><img src="assets/img/carbo/22-product-visual-visualize.png" alt="Carbo product visual: emissions dashboard by life cycle stage" loading="lazy"></div></div>
+    <figcaption><span>22</span>Product visual - Visualize</figcaption>
+  </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Outcome<small>Impact</small></h2>
+    <p class="lead">Optimizing the free trial doubled the acquisition rate. Redesigning onboarding, navigation and forms multiplied the conversion rate by 2.5. Creating a carbon emissions tracking dashboard and redesigning the carbon reduction feature multiplied retention by 2.5 and doubled the renewal rate.</p>
+  </section>
+
+</main>
+
+<!-- End-of-page CTAs: same buttons as the top -->
+<section class="end">
+  <div class="ctas">
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+    <a class="cta fwd" id="nextEndA" href="#" data-peek>
+      <em data-cl>Next</em><span data-cl id="nextEndName">Project</span><b data-cl>→</b>
+    </a>
+  </div>
+</section>
+
+<script src="assets/js/orb-gl.js"></script>
+<script src="assets/js/project.js"></script>
+<script src="assets/js/keys.js"></script>
+</body>
+</html>

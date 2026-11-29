@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carbo — Enzo Wattebled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/project.css">
+</head>
+<!-- Pour une autre page projet : change uniquement data-project (carbo, stonks, voteer, amply, utopiales, other, wave, chaos, raum, offwhite, runover) puis remplace les visuels et les textes. -->
+<body data-project="carbo">
+<div id="dot"></div>
+<div id="peek"></div>
+<div id="lb" aria-hidden="true"></div>
+
+<nav>
+  <a href="index.html#top">Enzo Wattebled</a>
+  <div class="links">
+    <a href="about.html">About me</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="orb" id="orb"><div id="orbimg"></div></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+  <div class="toprow">
+    <!-- Top CTA: back to all projects -->
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+  </div>
+
+  <div class="hero-main">
+    <p class="kicker" id="kicker">UX-UI Design</p>
+    <h1 id="title">Carbo</h1>
+    <dl class="meta">
+      <div><dt>Year</dt><dd id="mYear">2025</dd></div>
+      <div><dt>Category</dt><dd id="mCat">UX-UI Design</dd></div>
+      <div><dt>Role</dt><dd>Product Designer</dd></div>
+      <div><dt>Duration</dt><dd>4 years</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="gallery">
+
+  <!-- Full-width visual. Replace .ph with <img src="..." alt="..."> or <video src="..." autoplay muted loop playsinline> -->
+  <figure class="media full ar-169 reveal" data-speed="1" style="--g1:#2001FF;--g2:#a99bff">
+    <div class="window"><div class="inner"><div class="ph"><span>Main visual</span><small>16:9 — full width</small></div></div></div>
+    <figcaption><span>01</span>Home screen</figcaption>
+  </figure>
+
+  <section class="text reveal">
+    <h2>Context<small>Brief</small></h2>
+    <p class="lead">Describe the context, the problem to solve and your role on the project here. Two or three sentences are enough: the visuals carry the rest.</p>
+  </section>
+
+  <!-- Two offset visuals -->
+  <div class="row asym">
+    <figure class="media ar-45 reveal" data-speed="1.2" style="--g1:#1f3bff;--g2:#8fa0ff">
+      <div class="window"><div class="inner"><div class="ph"><span>Visual 02</span><small>4:5</small></div></div></div>
+      <figcaption><span>02</span>Main flow</figcaption>
+    </figure>
+    <figure class="media ar-1 reveal push" data-speed="0.8" style="--g1:#2001FF;--g2:#c9c1ff">
+      <div class="window"><div class="inner"><div class="ph"><span>Visual 03</span><small>1:1</small></div></div></div>
+      <figcaption><span>03</span>Interface detail</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Approach<small>Process</small></h2>
+    <p class="lead">Explain in a few lines how you went from idea to interface: research, design decisions, iterations.</p>
+  </section>
+
+  <!-- Three vertical visuals, different speeds -->
+  <div class="row three">
+    <figure class="media ar-916 reveal" data-speed="0.7" style="--g1:#3a2bff;--g2:#9fa8ff">
+      <div class="window"><div class="inner"><div class="ph"><span>Visual 04</span><small>9:16</small></div></div></div>
+      <figcaption><span>04</span>Mobile — 1</figcaption>
+    </figure>
+    <figure class="media ar-916 reveal lift" data-speed="1.3" style="--g1:#2001FF;--g2:#7f6dff">
+      <div class="window"><div class="inner"><div class="ph"><span>Visual 05</span><small>9:16</small></div></div></div>
+      <figcaption><span>05</span>Mobile — 2</figcaption>
+    </figure>
+    <figure class="media ar-916 reveal" data-speed="0.9" style="--g1:#5b4bff;--g2:#d6d1ff">
+      <div class="window"><div class="inner"><div class="ph"><span>Visual 06</span><small>9:16</small></div></div></div>
+      <figcaption><span>06</span>Mobile — 3</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Desktop interface<small>Web screens</small></h2>
+    <p class="lead">Present the desktop screens here: one large screen for the overview, then overlapping screens to show the flow.</p>
+  </section>
+
+  <!-- Desktop 1: large screen in a browser frame -->
+    <figure class="media browser full ar-1610 reveal" data-speed="1" style="--g1:#2001FF;--g2:#a99bff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><div class="ph"><span>Visual 07</span><small>16:10 — full width</small></div></div></div>
+      </div>
+      <figcaption><span>07</span>Dashboard</figcaption>
+    </figure>
+
+  <!-- Desktop 2: two overlapping screens in a cascade -->
+  <div class="row cascade">
+    <figure class="media browser a ar-1610 reveal" data-speed="0.8" style="--g1:#1f3bff;--g2:#8fa0ff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><div class="ph"><span>Visual 08</span><small>16:10</small></div></div></div>
+      </div>
+      <figcaption><span>08</span>Screen 1 — List</figcaption>
+    </figure>
+    <figure class="media browser b ar-1610 reveal" data-speed="1.4" style="--g1:#3a2bff;--g2:#d6d1ff">
+      <div class="frame">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="window"><div class="inner"><div class="ph"><span>Visual 09</span><small>16:10</small></div></div></div>
+      </div>
+      <figcaption><span>09</span>Screen 2 — Detail</figcaption>
+    </figure>
+  </div>
+
+  <figure class="media full ar-21 reveal" data-speed="1" style="--g1:#1b00d6;--g2:#8ea2ff">
+    <div class="window"><div class="inner"><div class="ph"><span>Visual 10</span><small>21:9 — banner</small></div></div></div>
+    <figcaption><span>10</span>System overview</figcaption>
+  </figure>
+
+  <section class="text reveal">
+    <h2>Outcome<small>Impact</small></h2>
+    <p class="lead">Conclude with what the project delivered: deliverables, feedback, numbers if you have any.</p>
+  </section>
+</main>
+
+<!-- End-of-page CTAs: same buttons as the top -->
+<section class="end">
+  <div class="ctas">
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+    <a class="cta fwd" id="nextEndA" href="#" data-peek>
+      <em data-cl>Next</em><span data-cl id="nextEndName">Project</span><b data-cl>→</b>
+    </a>
+  </div>
+</section>
+
+<script src="assets/js/orb-gl.js"></script>
+<script src="assets/js/project.js"></script>
+<script src="assets/js/keys.js"></script>
+</body>
+</html>

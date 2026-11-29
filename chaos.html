@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chaos — Enzo Wattebled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/project.css">
+</head>
+<!-- Pour une autre page projet : change uniquement data-project (carbo, stonks, voteer, amply, utopiales, other, wave, chaos, raum, offwhite, runover) puis remplace les visuels et les textes. -->
+<body data-project="chaos" data-category="School project" data-kicker="Video &amp; Interactions">
+<div id="dot"></div>
+<div id="peek"></div>
+<div id="lb" aria-hidden="true"></div>
+
+<nav>
+  <a href="index.html#top">Enzo Wattebled</a>
+  <div class="links">
+    <a href="about.html">About me</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="orb" id="orb"><div id="orbimg"></div></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+  <div class="toprow">
+    <!-- Top CTA: back to all projects -->
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+  </div>
+
+  <div class="hero-main">
+    <p class="kicker" id="kicker">UX-UI Design</p>
+    <h1 id="title">Carbo</h1>
+    <dl class="meta">
+      <div><dt>Year</dt><dd id="mYear">2025</dd></div>
+      <div><dt>Category</dt><dd id="mCat">UX-UI Design</dd></div>
+      <div><dt>Role</dt><dd>Creative Coder</dd></div>
+      <div><dt>Duration</dt><dd>1 week</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="gallery">
+
+  <figure class="media full reveal" data-speed="1" style="--ar:2200/1661;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/01-render.jpg" alt="Chaos installation: render" loading="lazy"></div></div>
+      <figcaption><span>01</span>Render</figcaption>
+    </figure>
+
+  <section class="text reveal">
+    <h2>Context<small>Workshop</small></h2>
+    <p class="lead">Made during a one-week workshop, this interactive installation simulates complex mathematical functions (strange attractors) in a 3D space to generate visuals.</p>
+  </section>
+
+  <div class="row asym">
+    <figure class="media  reveal" data-speed="1.2" style="--ar:1296/864;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/02-custom-controller.jpg" alt="Chaos installation: custom controller" loading="lazy"></div></div>
+      <figcaption><span>02</span>Custom controller</figcaption>
+    </figure>
+    <figure class="media  reveal push" data-speed="0.8" style="--ar:1296/864;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/03-workshop-team.jpg" alt="Chaos installation: workshop team" loading="lazy"></div></div>
+      <figcaption><span>03</span>Workshop team</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Approach<small>Sound &amp; interaction</small></h2>
+    <p class="lead">The output values of the function are linked to a script that generates abstract audio. The user can modify the initial values of the function using a custom-built box equipped with potentiometers. Changing the values changes both the displayed shape and the audio.</p>
+  </section>
+
+  <div class="row opp">
+    <figure class="media  reveal" data-speed="1" style="--ar:1423/1067;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/04-projection.jpg" alt="Chaos installation: projection" loading="lazy"></div></div>
+      <figcaption><span>04</span>Projection</figcaption>
+    </figure>
+    <figure class="media  reveal push" data-speed="0.8" style="--ar:1280/720;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><video src="assets/img/chaos/05-attractor-animation.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Chaos installation: attractor animation"></video></div></div>
+      <figcaption><span>05</span>Attractor animation</figcaption>
+    </figure>
+  </div>
+
+  <section class="text reveal">
+    <h2>Inspiration<small>Reading</small></h2>
+    <p class="lead">The book “The Theory of Chaos” by James Gleick was our main source of inspiration for this project.</p>
+  </section>
+
+  <div class="row asym">
+    <figure class="media  reveal" data-speed="1.2" style="--ar:1296/864;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/06-puredata-audio-setup.jpg" alt="Chaos installation: PureData audio setup" loading="lazy"></div></div>
+      <figcaption><span>06</span>PureData audio setup</figcaption>
+    </figure>
+    <figure class="media  reveal push" data-speed="0.8" style="--ar:2200/1375;--g1:#2001FF;--g2:#a99bff">
+      <div class="window"><div class="inner"><img src="assets/img/chaos/07-attractor-close-up.jpg" alt="Chaos installation: attractor close-up" loading="lazy"></div></div>
+      <figcaption><span>07</span>Attractor close-up</figcaption>
+    </figure>
+  </div>
+
+</main>
+
+<!-- End-of-page CTAs: same buttons as the top -->
+<section class="end">
+  <div class="ctas">
+    <a class="cta" href="index.html" data-dot>
+      <b data-cl>←</b><span data-cl>All projects</span>
+    </a>
+    <a class="cta fwd" id="nextEndA" href="#" data-peek>
+      <em data-cl>Next</em><span data-cl id="nextEndName">Project</span><b data-cl>→</b>
+    </a>
+  </div>
+</section>
+
+<script src="assets/js/orb-gl.js"></script>
+<script src="assets/js/project.js"></script>
+<script src="assets/js/keys.js"></script>
+</body>
+</html>

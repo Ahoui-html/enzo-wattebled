@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About me — Enzo Wattebled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body class="about">
+<div id="dot"></div>
+<div id="peek"></div>
+
+<nav>
+  <a href="index.html#top">Enzo Wattebled</a>
+  <div class="links">
+    <a href="about.html" aria-current="page">About me</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <div class="orb" id="orb"><div id="orbimg"></div></div>
+  <div class="toprow"><a class="cta" href="index.html" data-dot><b data-cl>←</b><span data-cl>All projects</span></a></div>
+  <div class="about-grid">
+    <figure class="reveal" data-parallax>
+      <!-- Remplace .ph par : <img src="photo.jpg" alt="Enzo Wattebled"> -->
+      <div class="window" style="--ar:4/5"><div class="inner"><img src="assets/img/enzo-wattebled.jpg" alt="Portrait of Enzo Wattebled" width="800" height="1056"></div></div>
+    </figure>
+    <div>
+      <h1 class="reveal">About me</h1>
+      <!-- Replace with your own presentation text -->
+      <p class="lead reveal">Hi, I’m Enzo, a French product designer. I seek to contribute to environmental and social projects that make an impact!</p>
+      <div class="body reveal">
+        <p>I also have other passions, such as drawing, music, and 3D worlds. I have completed a few projects in this area, which you can view in the “Video &amp; Interactions” section.</p>
+      </div>
+      <div class="ctas reveal">
+        <a class="cta dl" href="cv/CV-Enzo-Wattebled-FR.pdf" download data-dot><span data-cl>CV — French</span><b class="arrow" data-cl>↓</b></a>
+        <a class="cta dl" href="cv/CV-Enzo-Wattebled-EN.pdf" download data-dot><span data-cl>CV — English</span><b class="arrow" data-cl>↓</b></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<script src="assets/js/orb-gl.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/keys.js"></script>
+</body>
+</html>
