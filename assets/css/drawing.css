@@ -1,0 +1,20 @@
+/* Drawings & 3D — variante B : collage éditorial, grille 12 colonnes, parallax marqué */
+.intro{margin-top:5vh;padding-top:2.2vh;border-top:1px solid var(--line);font-size:1.05rem;font-weight:500;line-height:normal;letter-spacing:normal;color:var(--fg);max-width:none}
+.gallery.collage{display:flex;flex-direction:column;gap:5vh;padding:10vh 5vw 8vh}
+.grp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:1vw;align-items:start}
+.draw{margin:0;will-change:transform;position:relative}
+.draw .window{aspect-ratio:auto;min-height:24vw;background:linear-gradient(145deg,#2001FF12,#a99bff26)}
+.draw.loaded .window{min-height:0;background:none}
+.draw .inner{position:relative;top:0;left:0;right:0;height:auto;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .5s}
+.draw .inner img{width:100%;height:auto;display:block;object-fit:contain;opacity:0;transition:opacity .7s}
+.draw.loaded .inner img{opacity:1}
+.draw:hover .inner{transform:scale(1.04)}
+.draw.err .window::after{content:attr(data-name);display:grid;place-items:center;min-height:24vw;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:760px){
+ .gallery.collage{gap:7vh}
+ .grp{display:flex;flex-direction:column;gap:5vh}
+ .grp .draw{margin-top:0!important}
+ .draw .window{min-height:60vw}
+}
+
+@media(hover:hover) and (pointer:fine){*,*::before,*::after,a,button{cursor:none!important}}
