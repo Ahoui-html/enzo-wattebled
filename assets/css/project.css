@@ -197,3 +197,8 @@ nav a:hover{text-decoration-color:currentColor}
 .row.chain.deep.tight>figure.sm:nth-child(odd){margin-right:3vw}
 .row.chain.deep.tight>figure.sm.right:nth-child(n){margin-right:0}
 @media(max-width:760px){.row.chain.deep.tight>figure.sm:nth-child(n){margin-right:0}}
+@media(max-width:760px){
+ .chrome{gap:.9vw;padding:.9vw 2.2vw;min-height:15px}
+ .chrome i{width:1.5vw;height:1.5vw}
+ .chrome .url{margin-left:2vw;padding:.2vw 2vw;font-size:1.9vw}
+}
