@@ -42,8 +42,8 @@ h2 small{font-family:'Space Grotesk',sans-serif;font-style:normal;font-size:.8re
 .spacer{height:calc(12vh + env(safe-area-inset-bottom,0px))}
 
 /* CURSEUR + CARTE COLOREE */
-#peek{position:fixed;top:0;left:0;width:min(46vw,600px);aspect-ratio:16/10;border-radius:14px;pointer-events:none;z-index:15;opacity:0;scale:.6;transition:opacity .3s,scale .4s cubic-bezier(.2,.8,.2,1),background .4s;display:grid;place-items:end start;padding:14px;color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;will-change:transform}
-#peek.on{opacity:1;scale:1}
+#peek{position:fixed;top:0;left:0;width:min(46vw,600px);aspect-ratio:16/10;border-radius:14px;pointer-events:none;z-index:15;opacity:0;scale:1;clip-path:inset(0 100% 0 0);transition:none;display:grid;place-items:end start;padding:14px;color:#fff;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;will-change:transform}
+#peek.on{opacity:1;clip-path:inset(0 0 0 0);transition:clip-path .55s cubic-bezier(.2,.8,.2,1)}
 #dot{position:fixed;top:0;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--acc);pointer-events:none;z-index:30;transition:width .25s,height .25s,margin .25s;will-change:transform}
 #dot.big{width:54px;height:54px;margin:-27px 0 0 -27px}
 #dot.proj{width:54px;height:54px;margin:-27px 0 0 -27px;z-index:14;mix-blend-mode:normal;overflow:hidden;background:#2001FF}
