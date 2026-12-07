@@ -74,8 +74,8 @@
     }
     cx += (px - cx) * .3; cy += (py - cy) * .3;
     dot.style.transform = 'translate(' + cx + 'px,' + cy + 'px)'; if (window.OrbGL) OrbGL.tint(dot, document.getElementById('orb'), cx, cy);
-    pxp += (px - pxp) * .12; pyp += (py - pyp) * .12;
-    peek.style.transform = 'translate(' + Math.min(pxp + 30, innerWidth - peek.offsetWidth - 16) + 'px,' + (pyp - peek.offsetHeight * .3 + (pxp - px) * -.1) + 'px) rotate(' + ((px - pxp) * .05) + 'deg)';
+    pxp += (px - pxp) * .28; pyp += (py - pyp) * .28;
+    if (peekFor) { var ph = peek.offsetHeight, py2 = Math.max(16, Math.min(pyp - ph / 2, innerHeight - ph - 16)); peek.style.transform = 'translate(' + Math.min(pxp + 34, innerWidth - peek.offsetWidth - 16) + 'px,' + py2 + 'px)'; }
     if (cloneSrc.length) placeClone();
     requestAnimationFrame(frame);
   }
@@ -103,7 +103,7 @@
       peek.classList.add('on'); dot.classList.add('big', 'proj'); setClone(a);
     });
     a.addEventListener('mouseleave', function () {
-      peek.classList.remove('on'); dot.classList.remove('big', 'proj'); clearClone();
+      peek.classList.remove('on'); void peek.offsetWidth; dot.classList.remove('big', 'proj'); clearClone();
     });
   });
 
